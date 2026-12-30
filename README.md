@@ -1,5 +1,9 @@
 # Reusable Diegetic VR Inventory & Shop System (`VRDiageticUI`)
 
+[![Reusable Diegetic VR Inventory & Shop System Preview](https://lewishamiltonmills.github.io/assets/vr-inventory-preview.png)](https://lewishamiltonmills.github.io/#projects)
+
+*Click the preview above to watch the live video demo on [lewishamiltonmills.github.io](https://lewishamiltonmills.github.io/#projects).*
+
 Final Year Dissertation (CO6008) built in **Unreal Engine 5.7 (C++ & OpenXR)**. This project implements a modular, data-driven 3D shop and body-relative VR inventory framework designed to replace immersion-breaking 2D menu overlays with physical, world-space interactions.
 
 ## Key Systems Implemented
