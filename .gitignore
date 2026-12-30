@@ -1,0 +1,17 @@
+# Unreal Engine 5 generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# IDE & build artifacts
+.vs/
+.vscode/
+.vsconfig
+*.sln
+*.VC.db
+*.VC.opendb
+*.suo
+*.opensdf
+*.sdf
